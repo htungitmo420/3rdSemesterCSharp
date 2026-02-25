@@ -1,0 +1,337 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "Itmo.Dev.Editorconfig/1.0.12": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Itmo.Dev.Editorconfig.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Itmo.Dev.Editorconfig.dll": {}
+        },
+        "build": {
+          "build/Itmo.Dev.Editorconfig.props": {}
+        }
+      },
+      "SourceKit/1.1.50": {
+        "type": "package"
+      },
+      "SourceKit.Analyzers.Collections/1.0.50": {
+        "type": "package",
+        "dependencies": {
+          "SourceKit": "1.1.50"
+        }
+      },
+      "SourceKit.Analyzers.Enumerable/1.0.50": {
+        "type": "package",
+        "dependencies": {
+          "SourceKit": "1.1.50"
+        }
+      },
+      "SourceKit.Analyzers.MemberAccessibility/1.0.31": {
+        "type": "package",
+        "dependencies": {
+          "SourceKit": "1.1.31"
+        }
+      },
+      "SourceKit.Analyzers.Nullable/1.0.50": {
+        "type": "package",
+        "dependencies": {
+          "SourceKit": "1.1.50"
+        }
+      },
+      "SourceKit.Analyzers.Properties/1.0.50": {
+        "type": "package",
+        "dependencies": {
+          "SourceKit": "1.1.50"
+        }
+      },
+      "StyleCop.Analyzers/1.2.0-beta.507": {
+        "type": "package",
+        "dependencies": {
+          "StyleCop.Analyzers.Unstable": "1.2.0.507"
+        }
+      },
+      "StyleCop.Analyzers.Unstable/1.2.0.507": {
+        "type": "package"
+      }
+    }
+  },
+  "libraries": {
+    "Itmo.Dev.Editorconfig/1.0.12": {
+      "sha512": "+JwouEfM+SsBCCmP2h2escdpPF1Mx+kTms+lI2kjUaZyBOzR1Xt/LEhrwTQ2pd7cQ9Qpr/ul2MZehGIgUmgRxQ==",
+      "type": "package",
+      "path": "itmo.dev.editorconfig/1.0.12",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "build/Itmo.Dev.Editorconfig.props",
+        "content/Rules/.editorconfig",
+        "itmo.dev.editorconfig.1.0.12.nupkg.sha512",
+        "itmo.dev.editorconfig.nuspec",
+        "lib/netstandard2.0/Itmo.Dev.Editorconfig.dll"
+      ]
+    },
+    "SourceKit/1.1.50": {
+      "sha512": "dxG3n6AN1gO3w0cX8ebfH21K+Ga2W9ro+RN1vzJ6NAF8YSzq2HeEnYGVkVHnR8t9M2jklQnHBetbOnB6vaViQA==",
+      "type": "package",
+      "path": "sourcekit/1.1.50",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "analyzers/dotnet/cs/SourceKit.dll",
+        "sourcekit.1.1.50.nupkg.sha512",
+        "sourcekit.nuspec"
+      ]
+    },
+    "SourceKit.Analyzers.Collections/1.0.50": {
+      "sha512": "YfTg4iXGB4q6OqEacV3zXnRLHsAjP0wqh1wQ1rTEJgZDdClnoeY2Za3xI6XEdWTclws4+vf5uIi7dnC/ZImHqw==",
+      "type": "package",
+      "path": "sourcekit.analyzers.collections/1.0.50",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "analyzers/dotnet/cs/SourceKit.Analyzers.Collections.dll",
+        "sourcekit.analyzers.collections.1.0.50.nupkg.sha512",
+        "sourcekit.analyzers.collections.nuspec"
+      ]
+    },
+    "SourceKit.Analyzers.Enumerable/1.0.50": {
+      "sha512": "XKlKz51FfLYkmg7om3fI8Owt/EeXqzuuaJ8AjFdbo4Qkfr5UfjGTELkYOMPsZfGgZskMiVE88PXJHzcYd5ilHw==",
+      "type": "package",
+      "path": "sourcekit.analyzers.enumerable/1.0.50",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "analyzers/dotnet/cs/SourceKit.Analyzers.Enumerable.dll",
+        "sourcekit.analyzers.enumerable.1.0.50.nupkg.sha512",
+        "sourcekit.analyzers.enumerable.nuspec"
+      ]
+    },
+    "SourceKit.Analyzers.MemberAccessibility/1.0.31": {
+      "sha512": "Ri9M3YxJcTO8O64rjm1dXUAxM4otnaNFSSsXaPqrE7+coA02mq2qUY1hRFk0B95/CSkUQUvJR2sr+x2Vz0cDMw==",
+      "type": "package",
+      "path": "sourcekit.analyzers.memberaccessibility/1.0.31",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "analyzers/dotnet/cs/SourceKit.Analyzers.MemberAccessibility.dll",
+        "sourcekit.analyzers.memberaccessibility.1.0.31.nupkg.sha512",
+        "sourcekit.analyzers.memberaccessibility.nuspec"
+      ]
+    },
+    "SourceKit.Analyzers.Nullable/1.0.50": {
+      "sha512": "HgOw15lWBhu3NwwXsX48U8TZqCUgyVLwzESUKk8+seb7taDEdq7v1Hc7VOP9oWEvCbj/6DmCfyI4qyS0v8MrHg==",
+      "type": "package",
+      "path": "sourcekit.analyzers.nullable/1.0.50",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "analyzers/dotnet/cs/SourceKit.Analyzers.Nullable.dll",
+        "sourcekit.analyzers.nullable.1.0.50.nupkg.sha512",
+        "sourcekit.analyzers.nullable.nuspec"
+      ]
+    },
+    "SourceKit.Analyzers.Properties/1.0.50": {
+      "sha512": "yScfY0yhCnkdLb0weAG3N/XXsUGBta8bphvv+rWwInx/DiPMi8wGBHstqRJygmrhzeAp7b91+Gx+aIQ8Cr3pUg==",
+      "type": "package",
+      "path": "sourcekit.analyzers.properties/1.0.50",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE.md",
+        "README.md",
+        "analyzers/dotnet/cs/SourceKit.Analyzers.Properties.dll",
+        "sourcekit.analyzers.properties.1.0.50.nupkg.sha512",
+        "sourcekit.analyzers.properties.nuspec"
+      ]
+    },
+    "StyleCop.Analyzers/1.2.0-beta.507": {
+      "sha512": "/FtugDT66cKJJ+GGH7rNpG6UDrT4iIWz45M6lrXXHobDUFDHw+q5VgkbiR+6ffTO564ge7w6fQh/eoQhVdJO8Q==",
+      "type": "package",
+      "path": "stylecop.analyzers/1.2.0-beta.507",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "THIRD-PARTY-NOTICES.txt",
+        "stylecop.analyzers.1.2.0-beta.507.nupkg.sha512",
+        "stylecop.analyzers.nuspec"
+      ]
+    },
+    "StyleCop.Analyzers.Unstable/1.2.0.507": {
+      "sha512": "gTY3IQdRqDJ4hbhSA3e/R48oE8b/OiKfvwkt1QdNVfrJK2gMHBV8ldaHJ885jxWZfllK66soa/sdcjh9bX49Tw==",
+      "type": "package",
+      "path": "stylecop.analyzers.unstable/1.2.0.507",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "LICENSE",
+        "THIRD-PARTY-NOTICES.txt",
+        "analyzers/dotnet/cs/StyleCop.Analyzers.CodeFixes.dll",
+        "analyzers/dotnet/cs/StyleCop.Analyzers.dll",
+        "analyzers/dotnet/cs/de-DE/StyleCop.Analyzers.resources.dll",
+        "analyzers/dotnet/cs/en-GB/StyleCop.Analyzers.resources.dll",
+        "analyzers/dotnet/cs/es-MX/StyleCop.Analyzers.resources.dll",
+        "analyzers/dotnet/cs/fr-FR/StyleCop.Analyzers.resources.dll",
+        "analyzers/dotnet/cs/pl-PL/StyleCop.Analyzers.resources.dll",
+        "analyzers/dotnet/cs/pt-BR/StyleCop.Analyzers.resources.dll",
+        "analyzers/dotnet/cs/ru-RU/StyleCop.Analyzers.resources.dll",
+        "rulesets/StyleCopAnalyzersDefault.ruleset",
+        "stylecop.analyzers.unstable.1.2.0.507.nupkg.sha512",
+        "stylecop.analyzers.unstable.nuspec",
+        "tools/install.ps1",
+        "tools/uninstall.ps1"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "Itmo.Dev.Editorconfig >= 1.0.12",
+      "SourceKit.Analyzers.Collections >= 1.0.50",
+      "SourceKit.Analyzers.Enumerable >= 1.0.50",
+      "SourceKit.Analyzers.MemberAccessibility >= 1.0.31",
+      "SourceKit.Analyzers.Nullable >= 1.0.50",
+      "SourceKit.Analyzers.Properties >= 1.0.50",
+      "StyleCop.Analyzers >= 1.2.0-beta.507"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\PC\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "E:\\ITMO\\3rdSemester\\C#\\htungitmo420\\src\\Lab1\\Lab1.csproj",
+      "projectName": "Lab1",
+      "projectPath": "E:\\ITMO\\3rdSemester\\C#\\htungitmo420\\src\\Lab1\\Lab1.csproj",
+      "packagesPath": "C:\\Users\\PC\\.nuget\\packages\\",
+      "outputPath": "E:\\ITMO\\3rdSemester\\C#\\htungitmo420\\src\\Lab1\\obj\\",
+      "projectStyle": "PackageReference",
+      "centralPackageVersionsManagementEnabled": true,
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\PC\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "allWarningsAsErrors": true,
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "dependencies": {
+          "Itmo.Dev.Editorconfig": {
+            "target": "Package",
+            "version": "[1.0.12, )",
+            "versionCentrallyManaged": true
+          },
+          "SourceKit.Analyzers.Collections": {
+            "target": "Package",
+            "version": "[1.0.50, )",
+            "versionCentrallyManaged": true
+          },
+          "SourceKit.Analyzers.Enumerable": {
+            "target": "Package",
+            "version": "[1.0.50, )",
+            "versionCentrallyManaged": true
+          },
+          "SourceKit.Analyzers.MemberAccessibility": {
+            "target": "Package",
+            "version": "[1.0.31, )",
+            "versionCentrallyManaged": true
+          },
+          "SourceKit.Analyzers.Nullable": {
+            "target": "Package",
+            "version": "[1.0.50, )",
+            "versionCentrallyManaged": true
+          },
+          "SourceKit.Analyzers.Properties": {
+            "target": "Package",
+            "version": "[1.0.50, )",
+            "versionCentrallyManaged": true
+          },
+          "StyleCop.Analyzers": {
+            "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+            "suppressParent": "All",
+            "target": "Package",
+            "version": "[1.2.0-beta.507, )",
+            "versionCentrallyManaged": true
+          }
+        },
+        "centralPackageVersions": {
+          "coverlet.collector": "6.0.4",
+          "Itmo.Dev.Editorconfig": "1.0.12",
+          "Microsoft.Extensions.DependencyInjection": "10.0.1",
+          "Microsoft.NET.Test.Sdk": "17.14.1",
+          "NSubstitute": "5.3.0",
+          "SourceKit.Analyzers.Collections": "1.0.50",
+          "SourceKit.Analyzers.Enumerable": "1.0.50",
+          "SourceKit.Analyzers.MemberAccessibility": "1.0.31",
+          "SourceKit.Analyzers.Nullable": "1.0.50",
+          "SourceKit.Analyzers.Properties": "1.0.50",
+          "StyleCop.Analyzers": "1.2.0-beta.507",
+          "xunit": "2.9.3",
+          "xunit.runner.visualstudio": "3.1.4"
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

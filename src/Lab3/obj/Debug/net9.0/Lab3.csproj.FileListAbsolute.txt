@@ -1,0 +1,15 @@
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.csproj.AssemblyReference.cache
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.AssemblyInfoInputs.cache
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.AssemblyInfo.cs
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.csproj.CoreCompileInputs.cache
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.sourcelink.json
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.xml
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\bin\Debug\net9.0\Lab3.deps.json
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\bin\Debug\net9.0\Lab3.dll
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\bin\Debug\net9.0\Lab3.pdb
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\bin\Debug\net9.0\Lab3.xml
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.dll
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\refint\Lab3.dll
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\Lab3.pdb
+E:\ITMO\3rdSemester\C#\htungitmo420\src\Lab3\obj\Debug\net9.0\ref\Lab3.dll

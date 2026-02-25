@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "2UEP8F5HeG8=",
+  "success": true,
+  "projectFilePath": "E:\\ITMO\\3rdSemester\\C#\\htungitmo420\\src\\Lab5\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\itmo.dev.editorconfig\\1.0.12\\itmo.dev.editorconfig.1.0.12.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.1\\microsoft.extensions.dependencyinjection.10.0.1.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\sourcekit\\1.1.50\\sourcekit.1.1.50.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\sourcekit.analyzers.collections\\1.0.50\\sourcekit.analyzers.collections.1.0.50.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\sourcekit.analyzers.enumerable\\1.0.50\\sourcekit.analyzers.enumerable.1.0.50.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\sourcekit.analyzers.memberaccessibility\\1.0.31\\sourcekit.analyzers.memberaccessibility.1.0.31.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\sourcekit.analyzers.nullable\\1.0.50\\sourcekit.analyzers.nullable.1.0.50.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\sourcekit.analyzers.properties\\1.0.50\\sourcekit.analyzers.properties.1.0.50.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\stylecop.analyzers\\1.2.0-beta.507\\stylecop.analyzers.1.2.0-beta.507.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\stylecop.analyzers.unstable\\1.2.0.507\\stylecop.analyzers.unstable.1.2.0.507.nupkg.sha512"
+  ],
+  "logs": []
+}

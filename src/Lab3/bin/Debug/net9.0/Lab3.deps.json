@@ -1,0 +1,41 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Lab3/1.0.0": {
+        "dependencies": {
+          "Itmo.Dev.Editorconfig": "1.0.12"
+        },
+        "runtime": {
+          "Lab3.dll": {}
+        }
+      },
+      "Itmo.Dev.Editorconfig/1.0.12": {
+        "runtime": {
+          "lib/netstandard2.0/Itmo.Dev.Editorconfig.dll": {
+            "assemblyVersion": "1.0.12.0",
+            "fileVersion": "1.0.12.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lab3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Itmo.Dev.Editorconfig/1.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+JwouEfM+SsBCCmP2h2escdpPF1Mx+kTms+lI2kjUaZyBOzR1Xt/LEhrwTQ2pd7cQ9Qpr/ul2MZehGIgUmgRxQ==",
+      "path": "itmo.dev.editorconfig/1.0.12",
+      "hashPath": "itmo.dev.editorconfig.1.0.12.nupkg.sha512"
+    }
+  }
+}
